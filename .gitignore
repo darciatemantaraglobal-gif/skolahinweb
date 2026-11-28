@@ -1,0 +1,10 @@
+# Confidential: the funding proposal is sent on request, never published
+assets/*.pdf
+
+# Design inspector working files
+.taste-skill/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
