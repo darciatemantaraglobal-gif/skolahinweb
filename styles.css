@@ -161,8 +161,6 @@ strong { font-weight: 600; }
 .problem__grid .card--img figcaption { left: 24px; right: 24px; }
 
 /* aksen merah: target pasar, stempel, tombol utama, ornamen, kartu CTA */
-.funnel li[data-key="target"] { --c: var(--brand); }
-.sq[data-key="target"] { --c: var(--brand); }
 :root {
   --brand-deep: #4f3fc4;
 }
@@ -182,7 +180,6 @@ img.logo--footer { height: 44px; }
 
 
 /* angka pasar pertama kami dan status roadmap "Sekarang" */
-.funnel li[data-key="islam"] .funnel__n { color: var(--brand); }
 .stage--0 .stage__when { box-shadow: inset 0 0 0 2px var(--brand); color: var(--brand); }
 
 /* kalender: hari pendaftaran ditandai merah */
@@ -279,36 +276,35 @@ img.logo--footer { height: 44px; }
 .problem .card p:not(.card__lead) { color: #3a433f; }
 
 /* ============ MARKET ============ */
-.market__body { margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(14px, 1.6vw, 24px); align-items: stretch; }
-.squares-card { display: flex; flex-direction: column; justify-content: flex-end; min-height: 520px; }
-.squares { position: relative; aspect-ratio: 1; width: min(100%, 520px); }
-.sq {
-  position: absolute; left: 0; bottom: 0; width: calc(var(--s, 1) * 100%); aspect-ratio: 1;
-  border-radius: calc(var(--s, 1) * 24px + 4px); background: var(--c);
-  transition: background-color .3s ease, transform .9s var(--ease-out); transform-origin: 0 100%;
+.market__funnel { margin-top: 56px; padding: clamp(20px, 3vw, 44px); }
+.funnel { display: grid; gap: 10px; }
+.frow {
+  display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 48px); align-items: center;
+  padding: 6px; border-radius: 22px; cursor: default; transition: background-color .25s ease;
 }
-.sq[data-key="all"] { --c: #fff; }
-.sq[data-key="swasta"] { --c: var(--sage-2); }
-.sq[data-key="jabo"] { --c: var(--sage-4); }
-.sq[data-key="islam"] { --c: var(--sage-6); }
-.sq[data-key="target"] { --c: var(--ink); }
-.sq.is-on { --c: #e7b765; }
-.squares-card__note { margin-top: 18px; font-size: var(--step-small); color: var(--muted); }
-.funnel { display: grid; gap: 10px; align-content: stretch; }
-.funnel li {
-  display: grid; grid-template-columns: 14px auto 1fr; gap: 18px; align-items: center;
-  padding: 18px 22px; border-radius: 20px; background: #fff; box-shadow: var(--shadow);
-  cursor: default; transition: transform .25s var(--ease-out), background-color .2s ease;
+.frow:hover, .frow:focus-visible { background: var(--bg); }
+.frow__track { display: flex; justify-content: center; }
+.frow__bar {
+  width: var(--w, 100%); min-width: max-content; min-height: clamp(60px, 6vw, 78px); border-radius: 999px;
+  display: grid; place-items: center; background: var(--c); color: var(--t, var(--ink));
+  transform-origin: 50% 50%; transition: transform 1s var(--ease-out), filter .2s ease;
 }
-.funnel li:hover, .funnel li:focus-visible, .funnel li.is-on { transform: translateX(6px); background: var(--sage-1); }
-.funnel__dot { width: 14px; height: 14px; border-radius: 50%; background: var(--c); box-shadow: inset 0 0 0 1px rgba(18,22,20,.08); }
-.funnel li[data-key="all"] { --c: #fff; }
-.funnel li[data-key="swasta"] { --c: var(--sage-2); }
-.funnel li[data-key="jabo"] { --c: var(--sage-4); }
-.funnel li[data-key="islam"] { --c: var(--sage-6); }
-.funnel li[data-key="target"] { --c: var(--ink); }
-.funnel__n { font-weight: 500; font-size: clamp(1.75rem, 1rem + 1.8vw, 2.75rem); letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; min-width: 4.4ch; }
-.funnel__l { font-size: 0.9375rem; line-height: 1.35; color: #3a433f; }
+.frow:hover .frow__bar { filter: brightness(.97) saturate(1.1); }
+.frow[data-key="all"]    { --c: var(--sage-1); }
+.frow[data-key="swasta"] { --c: var(--sage-2); }
+.frow[data-key="jabo"]   { --c: var(--sage-3); }
+.frow[data-key="islam"]  { --c: var(--sage-5); --t: #fff; }
+.frow[data-key="target"] { --c: var(--brand); --t: #fff; }
+.frow__n { font-weight: 500; font-size: clamp(1.375rem, 0.9rem + 1.5vw, 2.25rem); letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; padding: 0 16px; }
+.frow__text { display: grid; gap: 2px; justify-items: start; }
+.frow__l { font-weight: 500; font-size: 1.0625rem; letter-spacing: -0.02em; line-height: 1.25; }
+.frow__d { font-size: 0.875rem; color: var(--muted); }
+.frow__pct {
+  margin-top: 6px; display: inline-flex; padding: 4px 10px; border-radius: 999px;
+  background: var(--sage-1); color: var(--sage-7); font-size: 0.8125rem; font-weight: 500; font-variant-numeric: tabular-nums;
+}
+.frow[data-key="target"] .frow__pct, .frow[data-key="islam"] .frow__pct { background: var(--brand-pale); color: var(--brand-deep); }
+.funnel__note { margin-top: 20px; font-size: 0.8125rem; color: var(--muted); text-align: center; }
 
 /* ============ STUDENTS ============ */
 .bars { margin-top: 56px; }
@@ -525,8 +521,8 @@ input[type="range"] { width: 100%; height: 36px; margin: 0; cursor: pointer; acc
 .js [data-rise] { opacity: 0.3; transform: translateY(28px); transition: opacity .6s ease, transform .8s var(--ease-out); transition-delay: var(--d, 0ms); }
 .js [data-rise].is-in { opacity: 1; transform: none; }
 .js .card[data-rise].is-in.tier:hover { transform: translateY(-4px); }
-.js .sq { transform: scale(0.001); }
-.js .is-in .sq { transform: scale(1); }
+.js .frow__bar { transform: scaleX(0.15); }
+.js .is-in .frow__bar { transform: scaleX(1); }
 .js .bar-seg { transform: scaleX(0); }
 .js .is-in .bar-seg { transform: scaleX(1); }
 .js .stage__when { transform: scaleX(0.04); }
@@ -548,7 +544,7 @@ input[type="range"] { width: 100%; height: 36px; margin: 0; cursor: pointer; acc
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0ms !important; }
-  .js [data-rise], .js .sq, .js .bar-seg, .js .stage__when, .js .arr-col__bar, .js .alloc__seg { opacity: 1; transform: none; }
+  .js [data-rise], .js .frow__bar, .js .bar-seg, .js .stage__when, .js .arr-col__bar, .js .alloc__seg { opacity: 1; transform: none; }
 }
 
 /* ============ TABLET ============ */
@@ -585,9 +581,14 @@ input[type="range"] { width: 100%; height: 36px; margin: 0; cursor: pointer; acc
   .problem__grid > .card { min-height: 0; }
   .problem__grid .card--img { min-height: 300px; }
   .keys dl > div { padding: 16px 18px; }
-  .squares-card { min-height: 0; }
-  .funnel li { grid-template-columns: 12px 1fr; gap: 4px 14px; padding: 16px; }
-  .funnel__dot { grid-row: 1 / span 2; }
+  .market__funnel { padding: 16px 12px; }
+  .funnel { gap: 18px; }
+  .frow { grid-template-columns: 1fr; gap: 8px; padding: 4px; }
+  .frow__track { justify-content: flex-start; }
+  .frow__bar { min-height: 52px; justify-items: start; }
+  .frow__n { font-size: 1.375rem; }
+  .frow__text { padding: 0 6px; }
+  .funnel__note { text-align: left; }
   .bar-row { grid-template-columns: 1fr; gap: 6px; }
   .bar-row__track { height: 34px; }
   .bar-seg { font-size: 0; padding: 0; border-radius: 10px; }

@@ -77,21 +77,29 @@ function applyMoney() {
   });
 }
 
-/* ---------- Area-proportional squares: number of schools ---------- */
-(function squares() {
+/* ---------- Market funnel: number of schools ----------
+   Lebar batang memakai skala log (supaya 1.500 tetap terlihat di samping 555.684);
+   persentase antar-tahap dihitung persis dari DATA. */
+(function funnel() {
   const s = DATA.schools;
-  document.querySelectorAll('.sq').forEach((el, i) => {
-    el.style.setProperty('--s', Math.sqrt(s[el.dataset.key] / s.all).toFixed(4));
-    el.style.transitionDelay = `${i * 120}ms`;
-  });
-  document.querySelectorAll('.funnel li').forEach(li => {
-    const n = s[li.dataset.key];
-    li.querySelector('.funnel__n').textContent = fmtInt(n);
-    const sq = document.querySelector(`.sq[data-key="${li.dataset.key}"]`);
-    const on = () => { sq.classList.add('is-on'); li.classList.add('is-on'); };
-    const off = () => { sq.classList.remove('is-on'); li.classList.remove('is-on'); };
-    li.addEventListener('mouseenter', on); li.addEventListener('mouseleave', off);
-    li.addEventListener('focus', on); li.addEventListener('blur', off);
+  const order = ['all', 'swasta', 'jabo', 'islam', 'target'];
+  const of = { swasta: 'of all schools', jabo: 'of private schools', islam: 'of Greater Jakarta', target: 'of our first market' };
+  const lo = Math.log10(s.target), hi = Math.log10(s.all), minW = 22;
+  order.forEach((key, i) => {
+    const li = document.querySelector(`.frow[data-key="${key}"]`);
+    if (!li) return;
+    const n = s[key];
+    const w = minW + (Math.log10(n) - lo) / (hi - lo) * (100 - minW);
+    li.style.setProperty('--w', `${w.toFixed(1)}%`);
+    li.querySelector('.frow__n').textContent = fmtInt(n);
+    li.querySelector('.frow__bar').style.transitionDelay = `${i * 110}ms`;
+    if (i > 0) {
+      const pct = n / s[order[i - 1]] * 100;
+      const chip = document.createElement('span');
+      chip.className = 'frow__pct';
+      chip.textContent = `${trim(pct, 1)}% ${of[key]}`;
+      li.querySelector('.frow__text').appendChild(chip);
+    }
   });
 })();
 
@@ -222,7 +230,7 @@ applyMoney();
 /* ---------- Section entrances ---------- */
 (function entrances() {
   document.querySelectorAll('main > section:not(.hero)').forEach(sec => {
-    sec.querySelectorAll(':scope > .h-sec, :scope > .sec-sub, .funnel li, .search, .calc__card, .ask__card, .cta__card, .stage p').forEach(el => el.setAttribute('data-rise', ''));
+    sec.querySelectorAll(':scope > .h-sec, :scope > .sec-sub, .search, .calc__card, .ask__card, .cta__card, .stage p').forEach(el => el.setAttribute('data-rise', ''));
     sec.querySelectorAll('[data-rise]').forEach((el, i) => el.style.setProperty('--d', `${Math.min(i, 6) * 70}ms`));
   });
 
@@ -248,6 +256,6 @@ applyMoney();
     });
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
 
-  document.querySelectorAll('main > section:not(.hero), .bars, .squares, .stagebar, .arr-chart, .alloc, .market__body').forEach(el => io.observe(el));
+  document.querySelectorAll('main > section:not(.hero), .bars, .market__funnel, .stagebar, .arr-chart, .alloc').forEach(el => io.observe(el));
   document.querySelectorAll('.hero [data-rise]').forEach((el, i) => { el.style.setProperty('--d', `${200 + i * 110}ms`); requestAnimationFrame(() => el.classList.add('is-in')); });
 })();

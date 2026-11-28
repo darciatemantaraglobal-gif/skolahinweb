@@ -126,25 +126,30 @@
   <h2 id="market-title" class="h-sec">377,292 private schools</h2>
   <p class="sec-sub">Of Indonesia's 555,684 schools from preschool to high school, two thirds are private. We start in Greater Jakarta, where half of all private schools are Islamic.</p>
 
-  <div class="market__body">
-    <div class="card card--mint squares-card" data-rise>
-      <div class="squares" data-ui aria-hidden="true">
-        <div class="sq" data-key="all"></div>
-        <div class="sq" data-key="swasta"></div>
-        <div class="sq" data-key="jabo"></div>
-        <div class="sq" data-key="islam"></div>
-        <div class="sq" data-key="target"></div>
-      </div>
-      <p class="squares-card__note">Each square's area is proportional to its number of schools</p>
-    </div>
-
+  <div class="card card--white market__funnel" data-ui data-rise>
     <ol class="funnel" aria-label="Number of schools, from national total to 12-month target">
-      <li data-key="all" tabindex="0"><span class="funnel__dot"></span><span class="funnel__n" data-count="555684">555,684</span><span class="funnel__l">Schools in Indonesia, public and private</span></li>
-      <li data-key="swasta" tabindex="0"><span class="funnel__dot"></span><span class="funnel__n" data-count="377292">377,292</span><span class="funnel__l">Private schools, the market we can charge</span></li>
-      <li data-key="jabo" tabindex="0"><span class="funnel__dot"></span><span class="funnel__n" data-count="35818">35,818</span><span class="funnel__l">Private schools in Greater Jakarta</span></li>
-      <li data-key="islam" tabindex="0"><span class="funnel__dot"></span><span class="funnel__n" data-count="18665">18,665</span><span class="funnel__l">Islamic private schools in Greater Jakarta (52.1%), our first market</span></li>
-      <li data-key="target" tabindex="0"><span class="funnel__dot"></span><span class="funnel__n" data-count="1500">1,500</span><span class="funnel__l">Schools we aim to list within 12 months</span></li>
+      <li class="frow" data-key="all" tabindex="0">
+        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="555684">555,684</span></div></div>
+        <div class="frow__text"><span class="frow__l">Schools in Indonesia</span><span class="frow__d">Public and private, preschool to high school</span></div>
+      </li>
+      <li class="frow" data-key="swasta" tabindex="0">
+        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="377292">377,292</span></div></div>
+        <div class="frow__text"><span class="frow__l">Private schools</span><span class="frow__d">The market we can charge</span></div>
+      </li>
+      <li class="frow" data-key="jabo" tabindex="0">
+        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="35818">35,818</span></div></div>
+        <div class="frow__text"><span class="frow__l">Private schools in Greater Jakarta</span><span class="frow__d">Where we launch</span></div>
+      </li>
+      <li class="frow" data-key="islam" tabindex="0">
+        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="18665">18,665</span></div></div>
+        <div class="frow__text"><span class="frow__l">Islamic private schools in Greater Jakarta</span><span class="frow__d">Our first market</span></div>
+      </li>
+      <li class="frow" data-key="target" tabindex="0">
+        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="1500">1,500</span></div></div>
+        <div class="frow__text"><span class="frow__l">Schools listed within 12 months</span><span class="frow__d">Our target after this round</span></div>
+      </li>
     </ol>
+    <p class="funnel__note">Bars use a log scale so the smallest step stays visible. Percentages are exact.</p>
   </div>
   <p class="source">Source: Dapodik, Ministry of Primary and Secondary Education, as of 30 October 2026.</p>
 </section>
