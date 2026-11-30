@@ -347,9 +347,10 @@ img.logo--footer { height: 44px; }
 .sim__table th:first-child { text-align: left; }
 .sim__table tbody th { font-weight: 500; }
 .sim__table tbody th small { display: block; margin-top: 2px; font-size: 0.8125rem; font-weight: 400; color: var(--muted); }
-.sim__table tbody tr:nth-child(odd) { background: transparent; }
+/* .table.sim__table menang atas zebra-stripe umum .table yang didefinisikan lebih bawah */
+.table.sim__table tbody tr:nth-child(odd) { background: transparent; }
 .sim__table tbody tr { border-top: 1px solid var(--bg); }
-.sim__table tbody tr.is-hl { background: var(--brand-pale); }
+.table.sim__table tbody tr.is-hl { background: var(--brand-pale); }
 .sim__table tbody tr.is-hl th { border-radius: 14px 0 0 14px; }
 .sim__table tbody tr.is-hl td:last-child { border-radius: 0 14px 14px 0; }
 .sim__arr { font-weight: 600; font-size: clamp(1.25rem, 1rem + 0.6vw, 1.5rem); letter-spacing: -0.035em; color: var(--brand-deep); white-space: nowrap; }
