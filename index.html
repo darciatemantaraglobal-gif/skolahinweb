@@ -123,35 +123,113 @@
 
 <!-- ============ MARKET: SCHOOLS ============ -->
 <section class="market block" id="market" aria-labelledby="market-title">
-  <h2 id="market-title" class="h-sec">377,292 private schools</h2>
-  <p class="sec-sub">Of Indonesia's 555,684 schools from preschool to high school, two thirds are private. We start in Greater Jakarta, where half of all private schools are Islamic.</p>
+  <h2 id="market-title" class="h-sec">Market size</h2>
+  <p class="sec-sub">According to Dapodik data from the Ministry of Primary and Secondary Education as of 30 October 2026, Indonesia has 555,684 schools from preschool to high school. Skolahin narrows that population step by step, to focus on schools with their own budgets and an urgent need to go digital.</p>
 
+  <!-- Block 1: TAM – SAM – SOM -->
+  <h3 class="m-sub">From national to beachhead: TAM, SAM, SOM</h3>
   <div class="card card--white market__funnel" data-ui data-rise>
-    <ol class="funnel" aria-label="Number of schools, from national total to 12-month target">
-      <li class="frow" data-key="all" tabindex="0">
+    <ol class="funnel" aria-label="Market layers from the national total to the three-year execution target">
+      <li class="frow" data-key="all" data-n="555684" tabindex="0">
         <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="555684">555,684</span></div></div>
-        <div class="frow__text"><span class="frow__l">Schools in Indonesia</span><span class="frow__d">Public and private, preschool to high school</span></div>
+        <div class="frow__text"><span class="frow__l"><span class="frow__tag">National</span> All schools</span><span class="frow__d">Public and private, preschool to senior and vocational high school.</span></div>
       </li>
-      <li class="frow" data-key="swasta" tabindex="0">
+      <li class="frow" data-key="tam" data-n="377292" tabindex="0">
         <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="377292">377,292</span></div></div>
-        <div class="frow__text"><span class="frow__l">Private schools</span><span class="frow__d">The market we can charge</span></div>
+        <div class="frow__text"><span class="frow__l"><span class="frow__tag">TAM</span> Private schools</span><span class="frow__d">Every private school in Indonesia. Public schools are excluded: they are bound by government budgets and procurement.</span><span class="frow__pct">67.9% of all schools</span></div>
       </li>
-      <li class="frow" data-key="jabo" tabindex="0">
-        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="35818">35,818</span></div></div>
-        <div class="frow__text"><span class="frow__l">Private schools in Greater Jakarta</span><span class="frow__d">Where we launch</span></div>
+      <li class="frow" data-key="sam" data-n="152500" tabindex="0">
+        <div class="frow__track"><div class="frow__bar"><span class="frow__n">145,000–160,000</span></div></div>
+        <div class="frow__text"><span class="frow__l"><span class="frow__tag">SAM</span> Established private schools <em class="est">(estimate)</em></span><span class="frow__d">Primary to high schools, plus established kindergartens, with their own operating budget and an active need to recruit students. Excludes micro playgroups with no annual IT budget.</span><span class="frow__pct">≈38–42% of TAM</span></div>
       </li>
-      <li class="frow" data-key="islam" tabindex="0">
+      <li class="frow" data-key="som" data-n="18665" tabindex="0">
         <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="18665">18,665</span></div></div>
-        <div class="frow__text"><span class="frow__l">Islamic private schools in Greater Jakarta</span><span class="frow__d">Our first market</span></div>
+        <div class="frow__text"><span class="frow__l"><span class="frow__tag">SOM phase 1</span> Beachhead market</span><span class="frow__d">Islamic private schools in Greater Jakarta: kindergartens, primary, junior and senior high schools, madrasahs and pesantren.</span><span class="frow__pct">52.1% of Greater Jakarta's 35,818 private schools</span></div>
       </li>
-      <li class="frow" data-key="target" tabindex="0">
-        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="1500">1,500</span></div></div>
-        <div class="frow__text"><span class="frow__l">Schools listed within 12 months</span><span class="frow__d">Our target after this round</span></div>
+      <li class="frow" data-key="target" data-n="1800" tabindex="0">
+        <div class="frow__track"><div class="frow__bar"><span class="frow__n" data-count="1800">1,800</span></div></div>
+        <div class="frow__text"><span class="frow__l"><span class="frow__tag">3-year target</span> Active paying schools</span><span class="frow__d">Phased: 120 schools in year 1, 600 in year 2 and 1,800 in year 3.</span><span class="frow__pct">≈9.6% of the beachhead · ≈1.1–1.2% of SAM</span></div>
       </li>
     </ol>
-    <p class="funnel__note">Bars use a log scale so the smallest step stays visible. Percentages are exact.</p>
+    <p class="funnel__note">Bars use a log scale so every layer stays visible. The SAM bar sits at the midpoint of its estimated range.</p>
   </div>
-  <p class="source">Source: Dapodik, Ministry of Primary and Secondary Education, as of 30 October 2026.</p>
+
+  <!-- Block 2: segments -->
+  <h3 class="m-sub">Who buys: three segments</h3>
+  <div class="segments">
+    <article class="card card--sage seg seg--main" data-rise>
+      <span class="seg__tag">Primary segment · Sweet spot</span>
+      <h4 class="seg__title">Mid-size private and integrated Islamic schools</h4>
+      <p class="seg__eg">SDIT, SMPIT, SMAIT, boarding schools</p>
+      <dl class="seg__list">
+        <div><dt>Profile</dt><dd>About 150–800 students, run by an active foundation, set their own enrollment fees and tuition, and compete hard for new students every school year.</dd></div>
+        <div><dt>Needs</dt><dd>A credible digital presence on a custom .sch.id domain, easy updates to admission and fee information, and applicant management without hiring full-time IT staff.</dd></div>
+        <div><dt>Plans</dt><dd>Pro (Rp 3.5–4M/year) and Smart School AI Suite (Rp 6–7.5M/year)</dd></div>
+      </dl>
+    </article>
+    <article class="card card--white seg" data-rise>
+      <span class="seg__tag">Secondary segment</span>
+      <h4 class="seg__title">Multi-level school foundations</h4>
+      <p class="seg__eg">One foundation, 2–5 school units</p>
+      <dl class="seg__list">
+        <div><dt>Profile</dt><dd>A foundation running two to five units, from kindergarten to high school, on one campus or across branches in several cities.</dd></div>
+        <div><dt>Needs</dt><dd>Consistent branding across units, and one central dashboard for the foundation board to track inquiries and applicants for every unit.</dd></div>
+        <div><dt>Plans</dt><dd>Multi-unit bundle (estimated Rp 10–25M/year per foundation)</dd></div>
+      </dl>
+    </article>
+    <article class="card card--white seg" data-rise>
+      <span class="seg__tag">Supply acquisition · Entry point</span>
+      <h4 class="seg__title">Preschools and small private schools</h4>
+      <p class="seg__eg">Under 150 students</p>
+      <dl class="seg__list">
+        <div><dt>Profile</dt><dd>Limited marketing budget and no official website, relying on printed brochures, Instagram or WhatsApp.</dd></div>
+        <div><dt>Strategic role</dt><dd>Acquired through the Free plan (directory listing and a skolahin.id minisite) to build dense parent search results in every district, then converted to paid plans.</dd></div>
+      </dl>
+    </article>
+  </div>
+
+  <!-- Block 3: simulation table -->
+  <h3 class="m-sub">Market value simulation, bottom-up</h3>
+  <p class="m-lead">A conservative calculation using a blended ARPU of Rp 4.5 million per year across the Pro and Smart School AI plans, before additional revenue from online admission transactions.</p>
+  <div class="card card--white sim" data-rise>
+    <p class="sim__hint" aria-hidden="true">Swipe the table sideways to see potential ARR →</p>
+    <div class="sim__scroll" tabindex="0" aria-label="Market value simulation table, scrollable">
+      <table class="table sim__table">
+        <caption class="visually-hidden">Market penetration scenarios and potential annual recurring revenue</caption>
+        <thead>
+          <tr><th scope="col">Penetration scenario</th><th scope="col">School base</th><th scope="col">Adoption</th><th scope="col">Paying schools</th><th scope="col">Potential ARR / year</th></tr>
+        </thead>
+        <tbody>
+          <tr class="is-hl"><th scope="row">Beachhead focus <span class="sim__badge">Focus</span><small>Islamic private schools, Greater Jakarta</small></th><td>18,665</td><td>10%</td><td>1,866</td><td class="sim__arr">Rp 8.40 billion</td></tr>
+          <tr><th scope="row">All private schools in Greater Jakarta</th><td>35,818</td><td>10%</td><td>3,582</td><td class="sim__arr">Rp 16.12 billion</td></tr>
+          <tr class="is-hl"><th scope="row">National, conservative <span class="sim__badge">Conservative</span><small>From SAM</small></th><td>≈150,000 <em class="est">(est.)</em></td><td>5%</td><td>7,500</td><td class="sim__arr">Rp 33.75 billion</td></tr>
+          <tr><th scope="row">National, moderate<small>From the Dapodik TAM</small></th><td>377,292</td><td>5%</td><td>18,865</td><td class="sim__arr">Rp 84.89 billion</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Block 4: tailwinds -->
+  <h3 class="m-sub">Market tailwinds</h3>
+  <div class="tailwinds">
+    <article class="card card--white tw" data-rise>
+      <svg class="tw__icon" viewBox="0 0 40 40" aria-hidden="true"><rect x="11" y="4" width="18" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="20" cy="18" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="m24 22 4 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <h4>Young parents search online first</h4>
+      <p>Digital-native millennial and Gen Z parents compare fees, curriculum and school reviews online before they visit a campus.</p>
+    </article>
+    <article class="card card--white tw" data-rise>
+      <svg class="tw__icon" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34V18l8-6 8 6v16M22 34V12l6-5 6 5v22M4 34h32" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <h4>Urban private schools compete hard</h4>
+      <p>The rise of integrated schools and specialist curricula (tahfiz, bilingual, nature schools) makes a professional, informative website the baseline of parent trust.</p>
+    </article>
+    <article class="card card--white tw" data-rise>
+      <svg class="tw__icon" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="7" width="30" height="21" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 34h12M20 28v6M12 20l5-5 4 4 7-7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h4>Schools lag on digital infrastructure</h4>
+      <p>Most established private schools still depend on traditional web vendors that are hard to update, leaving room for a vertical CMS plus AI that unifies website, content and admissions.</p>
+    </article>
+  </div>
+
+  <p class="source">Source: Dapodik, Ministry of Primary and Secondary Education, as of 30 October 2026. SAM is Skolahin's estimate.</p>
 </section>
 
 <!-- ============ MARKET: STUDENTS ============ -->
