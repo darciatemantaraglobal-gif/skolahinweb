@@ -191,9 +191,22 @@ const calc = (() => {
     document.getElementById('calc-schools').textContent = fmtInt(n);
     document.getElementById('calc-arpu').textContent = rupiah(a * 1e6);
     document.getElementById('calc-tam').textContent = rupiah(tam * a * 1e6);
+    fit();
+  }
+  // Angka besar mengecil sendiri sampai muat di kotaknya, supaya tidak terpotong di layar sempit
+  const box = fig.parentElement;
+  function fit() {
+    box.style.fontSize = '';
+    const avail = box.clientWidth, need = box.scrollWidth;
+    if (need > avail && avail > 0) {
+      const base = parseFloat(getComputedStyle(box).fontSize);
+      box.style.fontSize = `${Math.floor(base * avail / need * 0.98)}px`;
+    }
   }
   pen.addEventListener('input', update);
   arpu.addEventListener('input', update);
+  addEventListener('resize', fit);
+  if (document.fonts) { document.fonts.ready.then(fit); document.fonts.addEventListener('loadingdone', fit); }
   return { update };
 })();
 

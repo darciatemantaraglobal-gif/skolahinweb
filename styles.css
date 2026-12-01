@@ -192,7 +192,8 @@ html[lang="zh-Hans"] .seg__title, html[lang="zh-Hans"] .deck__title, html[lang="
 /* .nw: kelompok kata Mandarin yang tidak boleh dipenggal di tengah; baris hanya pecah di antara kelompok */
 .nw { white-space: nowrap; display: inline-block; }
 /* hindari satu huruf Mandarin tertinggal sendirian di baris terakhir */
-html[lang="zh-Hans"] :is(p, dd, li, h3, h4, small, figcaption, .frow__d, .frow__l, .seg__title, .team__role, .alloc__desc) { text-wrap: pretty; }
+/* text-wrap-style (bukan shorthand text-wrap) supaya white-space: nowrap di elemen lain tidak ikut dibatalkan */
+html[lang="zh-Hans"] :is(p, dd, li, h3, h4, small, figcaption, .frow__d, .frow__l, .seg__title, .team__role, .alloc__desc) { text-wrap-style: pretty; }
 html[lang="zh-Hans"] h1 { max-width: none; }
 html[lang="zh-Hans"] .bento .card__title { max-width: none; }
 html[lang="zh-Hans"] .h-sec { max-width: 16em; }
@@ -421,18 +422,21 @@ img.logo--footer { height: 44px; }
 .bar-row__note { display: none; }
 
 /* ============ CALC ============ */
-.calc__card { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: end; min-height: 520px; padding: clamp(28px, 4vw, 56px); }
+.calc__card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: end; min-height: 520px; padding: clamp(28px, 4vw, 56px); }
 .calc__title { font-weight: 500; font-size: var(--step-sec); line-height: 1; letter-spacing: -0.045em; max-width: 11ch; }
 .calc__controls { margin-top: 44px; display: grid; gap: 14px; max-width: 460px; }
 .control { padding: 18px 20px 10px; border-radius: 18px; background: rgba(255,255,255,.92); color: var(--ink); }
 .control label { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9375rem; font-weight: 500; }
 .control output { font-variant-numeric: tabular-nums; color: var(--sage-6); }
 input[type="range"] { width: 100%; height: 36px; margin: 0; cursor: pointer; accent-color: var(--sage-5); }
-.calc__result { padding: 28px; border-radius: 22px; background: rgba(255,255,255,.16); }
+.calc__result { min-width: 0; padding: 28px; border-radius: 22px; background: rgba(255,255,255,.16); }
+.calc__left { min-width: 0; }
+.control output { white-space: nowrap; }
 .calc__label { font-size: var(--step-small); opacity: .85; }
 .calc__figure {
   margin-top: 8px; font-weight: 500; line-height: 0.85; letter-spacing: -0.06em;
   font-size: clamp(4.5rem, 2rem + 8vw, 10rem); font-variant-numeric: tabular-nums; white-space: nowrap;
+  text-wrap: nowrap; max-width: 100%;
 }
 .calc__rp { font-size: 0.3em; letter-spacing: -0.03em; margin-right: 0.1em; }
 .calc__unit { font-size: 0.24em; letter-spacing: -0.03em; margin-left: 0.12em; }
