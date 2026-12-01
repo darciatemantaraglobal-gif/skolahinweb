@@ -28,18 +28,18 @@ const I18N_ZH = {
     { s: '.card__big', h: '费用透明' },
     { s: '.bento .card--mint > .visually-hidden', h: '家长可以比较入学费、月学费、认证等级、招生日期、课程、特色项目、设施和距离。' },
     { s: '.card--photo > img', a: 'alt', h: '印尼一所初中的教室里，老师正在屏幕上讲解世界地图' },
-    { s: '.cal__text', h: '报名信息直接进入学校后台' },
+    { s: '.cal__text', h: '<span class="nw">报名信息</span><span class="nw">直接进入</span><span class="nw">学校后台</span>' },
 
     // ---------- key numbers ----------
     { s: '.keys', a: 'aria-label', h: '本轮融资概览' },
     { s: '.keys dl > div:nth-child(1) dt', h: '本轮' },
-    { s: '.keys dl > div:nth-child(1) dd', h: '种子前轮 <span data-idr="4000000000"></span>' },
+    { s: '.keys dl > div:nth-child(1) dd', h: '<span class="nw">种子前轮</span> <span class="nw" data-idr="4000000000"></span>' },
     { s: '.keys dl > div:nth-child(2) dt', h: '资金周期' },
     { s: '.keys dl > div:nth-child(2) dd', h: '12–15 个月' },
     { s: '.keys dl > div:nth-child(3) dt', h: '市场' },
-    { s: '.keys dl > div:nth-child(3) dd', h: '377,292 所私立学校' },
+    { s: '.keys dl > div:nth-child(3) dd', h: '<span class="nw">377,292 所</span><span class="nw">私立学校</span>' },
     { s: '.keys dl > div:nth-child(4) dt', h: '现状' },
-    { s: '.keys dl > div:nth-child(4) dd', h: '已收录 70 所学校' },
+    { s: '.keys dl > div:nth-child(4) dd', h: '<span class="nw">已收录</span> <span class="nw">70 所学校</span>' },
 
     // ---------- problem ----------
     { s: '#problem-title', h: '家长仍在靠宣传单选学校' },
@@ -79,18 +79,18 @@ const I18N_ZH = {
     { s: '.segments > article:nth-child(1) .seg__tag', h: '核心客群 · 最佳切入点' },
     { s: '.segments > article:nth-child(1) .seg__title', h: '中型私立学校与伊斯兰综合学校' },
     { s: '.segments > article:nth-child(1) .seg__eg', h: 'SDIT、SMPIT、SMAIT 及寄宿学校' },
-    { s: '.segments > article:nth-child(1) .seg__list', h: '<div><dt>画像</dt><dd>约 150–800 名学生，由活跃的基金会运营，自主收取入学费和学费，每个学年都在激烈争夺新生。</dd></div><div><dt>需求</dt><dd>使用 .sch.id 自有域名打造可信的线上形象，轻松更新招生和收费信息，无需聘请全职 IT 人员也能管理报名者。</dd></div><div><dt>套餐</dt><dd>Pro（每年 Rp 350–400万）与 Smart School AI 套件（每年 Rp 600–750万）</dd></div>' },
+    { s: '.segments > article:nth-child(1) .seg__list', h: '<div><dt>画像</dt><dd>约 150–800 名学生，由活跃的基金会运营，自主收取入学费和学费，每个学年都在激烈争夺新生。</dd></div><div><dt>需求</dt><dd>使用 .sch.id 自有域名打造可信的线上形象，轻松更新招生和收费信息，无需聘请全职 IT 人员也能管理报名者。</dd></div><div><dt>套餐</dt><dd>Pro（每年 <span class="nw">Rp 350–400万</span>）与 Smart School AI 套件（每年 <span class="nw">Rp 600–750万</span>）</dd></div>' },
     { s: '.segments > article:nth-child(2) .seg__tag', h: '次要客群' },
     { s: '.segments > article:nth-child(2) .seg__title', h: '多学段教育基金会' },
     { s: '.segments > article:nth-child(2) .seg__eg', h: '一个基金会，2–5 所学校' },
-    { s: '.segments > article:nth-child(2) .seg__list', h: '<div><dt>画像</dt><dd>一个基金会旗下有 2 至 5 个学校单位（幼儿园至高中），位于同一校区或分布在多个城市。</dd></div><div><dt>需求</dt><dd>各单位品牌形象统一，并通过一个集中后台，让基金会管理层查看所有单位的咨询和报名情况。</dd></div><div><dt>套餐</dt><dd>多校区打包（预计每个基金会每年 Rp 1,000–2,500万）</dd></div>' },
+    { s: '.segments > article:nth-child(2) .seg__list', h: '<div><dt>画像</dt><dd>一个基金会旗下有 2 至 5 个学校单位（幼儿园至高中），位于同一校区或分布在多个城市。</dd></div><div><dt>需求</dt><dd>各单位品牌形象统一，并通过一个集中后台，让基金会管理层查看所有单位的咨询和报名情况。</dd></div><div><dt>套餐</dt><dd>多校区打包（预计每个基金会每年 <span class="nw">Rp 1,000–2,500万</span>）</dd></div>' },
     { s: '.segments > article:nth-child(3) .seg__tag', h: '供给端获客 · 入口' },
     { s: '.segments > article:nth-child(3) .seg__title', h: '学前机构与小型私立学校' },
     { s: '.segments > article:nth-child(3) .seg__eg', h: '学生少于 150 名' },
     { s: '.segments > article:nth-child(3) .seg__list', h: '<div><dt>画像</dt><dd>营销预算有限，没有自己的官网，只依赖纸质宣传单、Instagram 或 WhatsApp。</dd></div><div><dt>战略作用</dt><dd>通过免费套餐（目录收录 + skolahin.id 迷你站）获取，在每个区建立密集的家长搜索结果，再逐步转化为付费套餐。</dd></div>' },
 
     { s: '.market > h3.m-sub:nth-of-type(3)', h: '市场价值测算（自下而上）' },
-    { s: '.m-lead', h: '保守测算：Pro 与 Smart School AI 两种套餐的综合 ARPU 按每年 Rp 450万 计算，不含线上招生交易带来的额外收入。' },
+    { s: '.m-lead', h: '保守测算：Pro 与 Smart School AI 两种套餐的综合 ARPU 按每年 <span class="nw">Rp 450万</span> 计算，不含线上招生交易带来的额外收入。' },
     { s: '.sim__hint', h: '左右滑动表格，查看潜在 ARR →' },
     { s: '.sim__scroll', a: 'aria-label', h: '市场价值测算表，可横向滚动' },
     { s: '.sim__table caption', h: '市场渗透情景与潜在年度经常性收入' },
@@ -155,7 +155,7 @@ const I18N_ZH = {
 
     // ---------- pricing ----------
     { s: '#pricing-title', h: '免费起步，按需升级' },
-    { s: '.tiers > .sec-sub', h: '传统建站公司前期收费 Rp 500–1,500万，还不含主机托管和独立的招生系统。' },
+    { s: '.tiers > .sec-sub', h: '传统建站公司前期收费 <span class="nw">Rp 500–1,500万</span>，还不含主机托管和独立的招生系统。' },
     { s: '.tiers__grid > article:nth-child(1) h3', h: '免费版' },
     { s: '.tiers__grid > article:nth-child(1) p:last-child', h: '目录简介、地图定位、默认子域名、意向表单。' },
     { s: '.tiers__grid > article:nth-child(2) .tier__price span', h: '/年' },
@@ -165,7 +165,7 @@ const I18N_ZH = {
     { s: '.tiers__grid > article:nth-child(4) h3', h: '增值服务' },
     { s: '.tiers__grid > article:nth-child(4) .tier__price', h: '按交易收费' },
     { s: '.tiers__grid > article:nth-child(4) p:last-child', h: '按每位线上报名者收费、认证档案、校友门户。' },
-    { s: '.tiers > .source', h: '4 人地推团队（每月约 Rp 3,600万）只需每月新增 7–9 所付费学校即可覆盖成本。' },
+    { s: '.tiers > .source', h: '4 人地推团队（每月约 <span class="nw">Rp 3,600万</span>）只需每月新增 7–9 所付费学校即可覆盖成本。' },
 
     // ---------- roadmap ----------
     { s: '#roadmap-title', h: '十五个月，三次发布' },
@@ -180,7 +180,7 @@ const I18N_ZH = {
 
     // ---------- projections ----------
     { s: '#projection-title', h: '从 70 所到 1,800 所学校' },
-    { s: '.numbers > .sec-sub', h: '产品基础用一年时间搭建完成，未稀释股权，每月成本约 Rp 1,000万。以下预测为示意性情景。' },
+    { s: '.numbers > .sec-sub', h: '产品基础用一年时间搭建完成，未稀释股权，每月成本约 <span class="nw">Rp 1,000万</span>。以下预测为示意性情景。' },
     { s: '.arr-card__label', h: '预测 ARR' },
     { s: '.arr-col:nth-child(1) .arr-col__l', h: '第 12 个月' },
     { s: '.arr-col:nth-child(2) .arr-col__l', h: '第 24 个月' },

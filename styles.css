@@ -189,6 +189,10 @@ html[lang="zh-Hans"] .cta__title, html[lang="zh-Hans"] .card__title, html[lang="
 html[lang="zh-Hans"] .seg__title, html[lang="zh-Hans"] .deck__title, html[lang="zh-Hans"] .card__lead {
   letter-spacing: -0.01em; line-height: 1.18;
 }
+/* .nw: kelompok kata Mandarin yang tidak boleh dipenggal di tengah; baris hanya pecah di antara kelompok */
+.nw { white-space: nowrap; display: inline-block; }
+/* hindari satu huruf Mandarin tertinggal sendirian di baris terakhir */
+html[lang="zh-Hans"] :is(p, dd, li, h3, h4, small, figcaption, .frow__d, .frow__l, .seg__title, .team__role, .alloc__desc) { text-wrap: pretty; }
 html[lang="zh-Hans"] h1 { max-width: none; }
 html[lang="zh-Hans"] .bento .card__title { max-width: none; }
 html[lang="zh-Hans"] .h-sec { max-width: 16em; }
